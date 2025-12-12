@@ -1,8 +1,10 @@
 import type { NextConfig } from "next";
+import "@/src/env";
 
 const nextConfig: NextConfig = {
-  /* config options here */
   reactCompiler: true,
+  typedRoutes: true,
+  cacheComponents: true,
 };
 
 export default nextConfig;
