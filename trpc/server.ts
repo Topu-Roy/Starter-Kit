@@ -5,7 +5,7 @@ import { createTRPCContext } from "@/server/api/trpc";
 import { createHydrationHelpers } from "@trpc/react-query/rsc";
 import { createQueryClient } from "./query-client";
 
-const createContext = cache(async () => createTRPCContext());
+const createContext = cache(async () => await createTRPCContext());
 const getQueryClient = cache(createQueryClient);
 const caller = createCaller(createContext);
 
